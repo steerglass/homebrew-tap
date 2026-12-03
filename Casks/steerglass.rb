@@ -1,6 +1,6 @@
 cask "steerglass" do
-  version "0.5.2"
-  sha256 "17ce317991d5429da8a3cf099b79b34398908254ac969f5e494657ad8c1faa37"
+  version "0.5.3"
+  sha256 "8283492dd724458cd6ab6a9d0d1d9c0cace15deec15b6542db6d57f148c2c651"
 
   url "https://steerglass.com/releases/#{version}/steerglass_#{version}_universal.dmg"
   name "Steerglass"
